@@ -1,0 +1,8 @@
+{
+  "name": "nefasta",
+  "compatibility_date": "2026-12-18",
+  "assets": {
+    "directory": "./public"
+  },
+  "workers_dev": true
+}
