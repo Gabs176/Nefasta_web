@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tarjeta de presentación Nefasta (9 × 5 cm)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+@page{size:90mm 50mm;margin:0}
+html,body{margin:0;background:#2a2d2a}
+body{display:flex;flex-direction:column;align-items:center;gap:24px;padding:24px}
+.card{width:340px;height:189px;box-sizing:border-box;background:#101210;color:#f2f3ed;font-family:Inter,system-ui,sans-serif;position:relative;overflow:hidden}
+.mono{font-family:'JetBrains Mono','DejaVu Sans Mono',monospace;font-weight:700;text-transform:uppercase}
+@media print{html,body{background:#101210}body{display:block;padding:0}.card{break-after:page;width:90mm;height:50mm}}
+</style>
+</head>
+<body>
+
+<!-- FRENTE -->
+<div class="card" id="frente" style="padding:20px 22px;display:flex;flex-direction:column;justify-content:space-between">
+<svg aria-hidden="true" viewBox="0 0 140 140" style="position:absolute;right:-14px;top:12px;width:130px;height:130px">
+<g fill="none" stroke="#3c4639" stroke-width="1.5">
+<path d="M70 70L22 22M70 70L118 22M70 70L22 118M70 70L118 118"/>
+<circle cx="70" cy="70" r="46" stroke-dasharray="3 6"/>
+</g>
+<g fill="#101210" stroke="#c4ff68" stroke-width="1.5">
+<rect x="54" y="54" width="32" height="32" rx="6"/>
+<rect x="12" y="12" width="20" height="20" rx="4"/>
+<rect x="108" y="12" width="20" height="20" rx="4"/>
+<rect x="12" y="108" width="20" height="20" rx="4"/>
+<rect x="108" y="108" width="20" height="20" rx="4"/>
+</g>
+</svg>
+<div style="position:relative;display:flex;flex-direction:column;gap:4px">
+<div style="font-size:40px;font-weight:900;letter-spacing:-2px;line-height:1">nefasta<span style="color:#c4ff68">.</span></div>
+<div style="font-size:12px;font-weight:600;color:#b4bcb2">Redes y WiFi para negocios</div>
+</div>
+<div class="mono" style="position:relative;font-size:10px;letter-spacing:.12em;color:#c4ff68">CDMX · Costa Chica de Guerrero</div>
+</div>
+
+<!-- REVERSO -->
+<div class="card" id="reverso" style="padding:18px 20px 16px 22px;display:flex;flex-direction:column;justify-content:space-between">
+<div style="display:flex;gap:14px;align-items:flex-start;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:10px;min-width:0">
+<div style="display:flex;flex-direction:column;gap:3px">
+<div style="font-size:16px;font-weight:800;letter-spacing:-.3px;line-height:1.2">Gabriel Flores Rico</div>
+<div style="font-size:11px;font-weight:600;color:#c4ff68;line-height:1.3">Pide el diagnóstico de tu red</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:3px;font-size:11px;line-height:1.35">
+<div><span style="color:#b4bcb2">WhatsApp y llamadas</span><br>55 3560 9164</div>
+<div style="color:#b4bcb2">gabriel.ig.trading@gmail.com</div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:5px;flex-shrink:0">
+<img src="qr-whatsapp.png" alt="Código QR para escribir por WhatsApp a Nefasta" style="width:92px;height:92px;display:block;border-radius:4px;image-rendering:pixelated">
+<div class="mono" style="font-size:9px;letter-spacing:.1em;color:#c4ff68">Escanéame</div>
+</div>
+</div>
+<div class="mono" style="border-top:1px solid #343b32;padding-top:7px;font-size:9.5px;color:#b4bcb2;letter-spacing:.02em;text-transform:none">nefasta.gabriel-ig-trading.workers.dev</div>
+</div>
+
+</body>
+</html>
